@@ -59,7 +59,7 @@
 ### 启动页
 #### 头部
 
-![maintitle](https://github.com/Ginsakura/MUSYNCSave/tree/main/ReadmeResources/how_to_use_maintitle.png "maintitle")
+![maintitle](https://github.com/Ginsakura/MUSYNCSave/blob/main/ReadmeResources/how_to_use_maintitle.png?raw=true "maintitle")
 
 ① 本程序标题
 
